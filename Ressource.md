@@ -7,6 +7,7 @@ Les ressources apparaissent sur des cases vides au début du jeu et au cours de 
 
 ## Prix de création de fourmi
 Par défaut: 
-| Test |
-| --- |
-| test |
+
+Ressource | Nombre de ressource | Nombre de fourmi
+--- | --- | ---
+Pain | 1 | 1
