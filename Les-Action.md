@@ -10,4 +10,4 @@
 
 ## Poser une ressource
 
-[coucou](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#attaquer)
+## Appliquer une phéromone
