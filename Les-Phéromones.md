@@ -23,8 +23,8 @@ Lorsqu’une fourmi est à portée d’une phéromone (zone verte), celle-ci est
 
 ### Interagir avec une phéromone au sol :
 
-Une phéromone disparaît progressivement à chaque fois qu’une fourmi passe dessus : sa portée diminue de 1.
-Lorsque la portée d'une phéromone atteint 0, elle disparait définitivement.
+Une phéromone disparaît progressivement à chaque fois qu’une fourmi passe dessus : sa portée diminue d'une unitée.
+Lorsque la portée d'une phéromone est nulle, elle disparait définitivement.
 
 ## Voir aussi
 
