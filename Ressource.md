@@ -1,5 +1,4 @@
 #Ressource
-* Pain
 ## Pain
 ### Description
 Les bouts de pain sont les ressources principales du jeu. Avec le pain, la reine peut créer des fourmis.
