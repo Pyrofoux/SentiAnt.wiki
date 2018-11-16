@@ -9,4 +9,4 @@ Les ressources apparaissent sur des cases vides au début du jeu et au cours de 
 Par défaut: 
 | Ressource | Nombre de ressource | Nombre de fourmi |
 |---|---|
-| Pain      |                   1 |                1 |
+| Pain | 1 | 1 |
