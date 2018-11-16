@@ -7,12 +7,12 @@ Chaque fourmi possède une chaîne de caractère qui est visible par les autres 
 Chaque fourmi possède un certain nombre de point de vie (Par défaut : 3)
 ## Action
 Les fourmis peuvent: 
-* se déplacer
-* creuser
+* (se déplacer)[https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#se-déplacer]
+* (creuser)[https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#creuser]
 * porter des ressources
-* ramasser des ressources
-* poser des ressources
-* attaquer d'autre fourmis
+* (ramasser des ressources)[https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#prendre-une-ressource]
+* (poser des ressources)[https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#poser-une-ressource]
+* (attaquer d'autre fourmis)[https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#attaquer]
 * poser des phéromones
 * passer son tour
 ## Champs de vision d'une fourmi
