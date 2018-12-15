@@ -15,6 +15,10 @@ Sur la carte du monde sont initialement répartis une nombre limité de ressourc
 Une fourmis peut évoluer sur cette case.
 On peut y trouver _au plus_ une resource et les fourmis peuvent y placer _au plus_ une phéromone.
 
+# Les murs (ou Dirt)
+
+un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
+
 # Cookie
 
 ## Description
@@ -44,34 +48,18 @@ Les fourmis peuvent:
   Pour ramasser une ressource, la fourmi doit être positionné sur la même case que cette ressource et ne pas avoir déjà 
   une ressource sur elle.
 * poser des ressources
-  **Coûte une action.**
+  **Coûte une action**
   Une fourmi peut poser la ressource qu'elle porte si elle en porte une.
 * attaquer d'autre fourmis
   **Coûte une action**
 * poser des phéromones
-* passer son tour
+  **Ne coute pas son tour à la fourmis.**
+Cette action peut être réalisé en parallèle à une autre des action ci-dessus.
+La fourmis applique une phéromone sur sa position.
+
+* passer son tour **Coûte une action**
 ## Champs de vision d'une fourmi
 Le champs de vision de la fourmi est limité à un carré centré sur elle. (Par défaut : 7x7)
-
-
-## Poser une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource)
-
-**Coute une action.**
-Une fourmi peut poser la ressource qu'elle porte.
-
-## Appliquer une phéromone
-
-**Ne coute pas son tour à la fourmis.**
-Cette action peut être réalisé en parallèle à une autre des action ci-dessus.
-La fourmis applique une [phéromone](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Phéromones) sur sa position.
-
-# Les murs (ou Dirt)
-
-un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la [creuser](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#creuser) pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource) enterrée.
-
-## Voir également
-
-* [Le Monde](https://github.com/Pyrofoux/SentiAnt/wiki/Le-Monde) - pour les autre types de cases
 
 # Les Phéromones
 
