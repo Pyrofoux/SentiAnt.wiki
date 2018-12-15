@@ -13,12 +13,12 @@ On y trouve 3 type de cases différentes :
 Sur la carte du monde sont initialement répartis une nombre limité de ressources. Celles-ci sont instancier lors de la génération de manière **aléatoire** et **équitable**.
 
 # Case Libre
-
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="100">
 Une fourmis peut évoluer sur cette case.
 On peut y trouver _au plus_ une resource et les fourmis peuvent y placer _au plus_ une phéromone.
 
 # Les murs (ou Dirt)
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/dirt.png" width="100">
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/walll.png" width="100">
 un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
 
 
