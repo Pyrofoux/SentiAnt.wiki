@@ -32,41 +32,27 @@ Chaque fourmi possède une chaîne de caractère qui est visible par les autres 
 Chaque fourmi possède un certain nombre de point de vie (Par défaut : 2)
 ## Action
 Les fourmis peuvent: 
-* se déplacer **Coute une action**
+* se déplacer 
+  **Coûte une action**
 * creuser
+  **Coûte une action**
 * porter des ressources
+  **Coûte une action**
+  Chaque fourmi peut porter une ressource sur elle.
 * ramasser des ressources
+  **Coûte une action**
+  Pour ramasser une ressource, la fourmi doit être positionné sur la même case que cette ressource et ne pas avoir déjà 
+  une ressource sur elle.
 * poser des ressources
+  **Coûte une action.**
+  Une fourmi peut poser la ressource qu'elle porte si elle en porte une.
 * attaquer d'autre fourmis
-* poser des phéromones](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#appliquer-une-phéromone)
+  **Coûte une action**
+* poser des phéromones
 * passer son tour
 ## Champs de vision d'une fourmi
 Le champs de vision de la fourmi est limité à un carré centré sur elle. (Par défaut : 7x7)
 
-
-# Les Action d'une fourmis
-
-## Se déplacer
-
-
-
-## Attaquer
-
-**Coute une action.**
-
-## Creuser
-
-**Coute une action.**
-
-## Ramasser une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource)
-
-**Coute une action.**
-Pour ramasser une ressource, la fourmi doit être positionné sur la même case que cette ressource et ne pas avoir déjà une ressource sur elle.
-
-## Porter une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource)
-
-**Coute une action.**
-Chaque fourmi peut porter une ressource sur elle.
 
 ## Poser une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource)
 
