@@ -1,3 +1,0 @@
-# HAY, bande de bathârrr!
-
----
