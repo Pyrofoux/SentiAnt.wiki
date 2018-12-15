@@ -21,6 +21,8 @@ On peut y trouver _au plus_ une resource et les fourmis peuvent y placer _au plu
 
 un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
 
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-rock.png" width="100">
+
 # Les Rochers
 
 Un rocher sur une case ne peut être impacté par une fourmis adjacente :
