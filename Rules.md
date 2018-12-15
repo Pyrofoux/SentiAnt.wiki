@@ -32,6 +32,9 @@ Un rocher sur une case ne peut être impacté par une fourmis adjacente :
 * elle ne peut pas y appliquer une phéromone
 
 # Ressource
+
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-bread.png" width="100">
+
 ## Description
 Les ressources permettent à la reine de créer des fourmis.
 
@@ -46,6 +49,7 @@ Ressource | Nombre de ressource | Nombre de fourmi
 Pain | 1 | 1
 
 # Cookie
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-cookie.png" width="100">
 
 ## Description
 Le cookie est une entité unique du jeu. Ramener le cookie à la reine de sa fourmilière fait gagner la partie à cette fourmilière. Le cookie peut être porter par une fourmi.
