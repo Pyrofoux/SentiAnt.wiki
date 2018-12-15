@@ -21,7 +21,7 @@ On peut y trouver au plus une resource et les fourmis peuvent y placer au plus u
 # Les murs (ou Dirt)
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/walll.png" width="100">
 
-un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
+Un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
 
 # Les Rochers
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-rock.png" width="100">
@@ -58,6 +58,8 @@ Le cookie est situé au milieu de la map.
 La reine est une unité immobile qui ne peut que créer des fourmis en consommant une ressource adjacent.
 
 # Fourmi
+
+<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant.png" width="100">
 
 ## Description
 Les fourmis sont les unités à tous faire de la fourmilière. Le comportement de celle-ci est dicté par un script donné par le joueur.
