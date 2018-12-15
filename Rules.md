@@ -14,17 +14,18 @@ Sur la carte du monde sont initialement répartis une nombre limité de ressourc
 
 # Case Libre
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="100">
+
 Une fourmis peut évoluer sur cette case.
-On peut y trouver _au plus_ une resource et les fourmis peuvent y placer _au plus_ une phéromone.
+On peut y trouver au plus une resource et les fourmis peuvent y placer au plus une phéromone.
 
 # Les murs (ou Dirt)
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/walll.png" width="100">
+
 un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
-
-
 
 # Les Rochers
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-rock.png" width="100">
+
 Un rocher sur une case ne peut être impacté par une fourmis adjacente :
 * elle ne peut pas s'y déplacer
 * elle ne peut pas le creuser
