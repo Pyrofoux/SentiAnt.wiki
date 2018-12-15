@@ -2,12 +2,14 @@
 
 ## Introduction
 Le monde de SentiAnt est organisé en grille fermée (le contour de la grille est un mur infranchissable).
-### Composition
+
+## Composition
 On y trouve 3 type de cases différentes :
 * Les cases libres
 * Les murs
 * Les rochers
-### Ressources du monde
+
+## Ressources du monde
 Sur la carte du monde sont initialement répartis une nombre limité de ressources. Celles-ci sont instancier lors de la génération de manière **aléatoire** et **équitable**.
 
 # Case Libre
@@ -19,50 +21,78 @@ On peut y trouver _au plus_ une resource et les fourmis peuvent y placer _au plu
 
 un mur est une case sur laquelle une fourmis ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuit s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
 
+# Les Rochers
+
+Un rocher sur une case ne peut être impacté par une fourmis adjacente :
+* elle ne peut pas s'y déplacer
+* elle ne peut pas le creuser
+* elle ne peut pas y appliquer une phéromone
+
+# Ressource
+## Description
+Les ressources permettent à la reine de créer des fourmis.
+
+## Emplacement
+Les ressources apparaissent sur des cases vides au début du jeu et au cours de la partie.
+
+## Prix de création de fourmi
+Par défaut: 
+
+Ressource | Nombre de ressource | Nombre de fourmi
+--- | --- | ---
+Pain | 1 | 1
+
 # Cookie
 
 ## Description
 Le cookie est une entité unique du jeu. Ramener le cookie à la reine de sa fourmilière fait gagner la partie à cette fourmilière. Le cookie peut être porter par une fourmi.
+
 ## Emplacement
 Le cookie est situé au milieu de la map.
+
+# Reine
+## Description
+La reine est une unité immobile qui ne peut que créer des fourmis en consommant une ressource adjacent.
 
 # Fourmi
 
 ## Description
 Les fourmis sont les unités à tous faire de la fourmilière. Le comportement de celle-ci est dicté par un script donné par le joueur.
+
 ## Donnée visible entre fourmis
 Chaque fourmi possède une chaîne de caractère qui est visible par les autres fourmis. Cette chaîne sera limité en longueur.
+
 ## Point de vie
 Chaque fourmi possède un certain nombre de point de vie (Par défaut : 2)
+
 ## Action
 Les fourmis peuvent: 
-* se déplacer 
-  **Coûte une action**
-* creuser
-  **Coûte une action**
-* porter des ressources
-  **Coûte une action**
-  Chaque fourmi peut porter une ressource sur elle.
-* ramasser des ressources
-  **Coûte une action**
-  Pour ramasser une ressource, la fourmi doit être positionné sur la même case que cette ressource et ne pas avoir déjà 
-  une ressource sur elle.
-* poser des ressources
-  **Coûte une action**
-  Une fourmi peut poser la ressource qu'elle porte si elle en porte une.
-* attaquer d'autre fourmis
-  **Coûte une action**
-* poser des phéromones
-  **Ne coute pas son tour à la fourmis.**
+### Se déplacer 
+**Coûte une action**
+### Creuser
+**Coûte une action**
+### Porter des ressources
+**Coûte une action**
+Chaque fourmi peut porter une ressource sur elle.
+### Ramasser des ressources
+**Coûte une action**
+Pour ramasser une ressource, la fourmi doit être positionné sur la même case que cette ressource et ne pas avoir déjà une ressource sur elle.
+### Poser des ressources
+**Coûte une action**
+Une fourmi peut poser la ressource qu'elle porte si elle en porte une.
+### Attaquer d'autre fourmis
+**Coûte une action**
+### Poser des phéromones
+**Ne coûte pas son tour à la fourmis.**
 Cette action peut être réalisé en parallèle à une autre des action ci-dessus.
 La fourmis applique une phéromone sur sa position.
+### Passer son tour
+**Coûte une action**
 
-* passer son tour **Coûte une action**
 ## Champs de vision d'une fourmi
 Le champs de vision de la fourmi est limité à un carré centré sur elle. (Par défaut : 7x7)
 
 # Les Phéromones
-
 ## Introduction
 
 La production et l'usage de phéromone est une caractéristique propre des insectes eusociaux. La structure sociale, la cohésion des congénères, la productivité de la colonie dépendent de ces molécules odorantes.
@@ -87,37 +117,4 @@ Lorsqu’une fourmi est à portée d’une phéromone (zone verte), celle-ci est
 ### Interagir avec une phéromone au sol :
 
 Une phéromone disparaît progressivement à chaque fois qu’une fourmi passe dessus : sa portée diminue d'une unitée.
-Lorsque la portée d'une phéromone est nulle, elle disparait définitivement.
-
-## Voir aussi
-
-[]()
-
-# Les Rochers
-
-Un rocher sur une case ne peut être impacté par une fourmis adjacente :
-* elle ne peut pas s'y [déplacer](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#se-déplacer)
-* elle ne peut pas le [creuser](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#creuser)
-* elle ne peut (_évidement_) pas y [appliquer une phéromone](https://github.com/Pyrofoux/SentiAnt/wiki/Les-Action#appliquer-une-phéromone).
-
-## Voir également
-
-* [Le Monde](https://github.com/Pyrofoux/SentiAnt/wiki/Le-Monde) - pour les autre types de cases
-
-# Reine
-## Description
-La reine est une unité immobile qui ne peut que créer des [fourmis](https://github.com/Pyrofoux/SentiAnt/wiki/Fourmi) en consommant une [ressource](https://github.com/Pyrofoux/SentiAnt/wiki/Ressource#prix-de-création-de-fourmi) adjacent.
-
-# Ressource
-## Description
-Les ressources permettent à la reine de créer des fourmis.
-
-## Emplacement
-Les ressources apparaissent sur des cases vides au début du jeu et au cours de la partie.
-
-## Prix de création de fourmi
-Par défaut: 
-
-Ressource | Nombre de ressource | Nombre de fourmi
---- | --- | ---
-Pain | 1 | 1
+Lorsque la portée d'une phéromone est nulle, elle disparaît définitivement.
