@@ -112,7 +112,7 @@ Lorsque vous êtes amenez à communiquer une information à plusieurs de vos fou
 
 ### Placer une phéromone dans le monde :
 
-Les différents types de phéromones sont identifiées par les entiers de 0 à 15 (inclus).
+Les différents types de phéromones sont identifiées par les entiers de 0 à 31 (inclus).
 Lorsqu'une fourmi applique une phéromone à sa position, toute phéromone précédente est totalement écrasée.
 
 ### Sentir une phéromone environnante :
@@ -127,3 +127,14 @@ Lorsqu’une fourmi est à portée d’une phéromone (zone verte), celle-ci est
 
 Une phéromone disparaît progressivement à chaque fois qu’une fourmi passe dessus : sa portée diminue d'une unitée.
 Lorsque la portée d'une phéromone est nulle, elle disparaît définitivement.
+
+## Ordre et priorité des actions des fourmis
+Les actions des fourmis sont simultanées sur toute la carte suivant cet ordre:
+* Phéromones : Placer les phéromones - Effacer une phéromone
+* Creuser : Retirer les bouts de terres creuser
+* Attaquer: Retirer les HP aux fourmis, retirer les fourmis mortes
+* Ramasser les bouts de pains ou cookie
+* Déposer les bouts de pains ou cookie
+* Déplacements : Déplacer les fourmis -> Effectuer le calcul de dégâts si collision + Retirer les fourmis mortes + Mettre un dégât à la phéromone sur laquelle on marche
+* Apparition des nouvelles fourmis
+* La Reine mange une ressource et une nouvelle apparaît sur la map
