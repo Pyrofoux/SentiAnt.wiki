@@ -1,5 +1,5 @@
-# Fonction Queen
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="100">
+# Fonction Queen <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
+
 ## Spawn ant
 * name: identifiant
 * type: type de la fourmi
@@ -10,17 +10,17 @@
 ## Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
 * direction: UP, DOWN, RIGHT, LEFT
 
-## Attack <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Attack <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
 * direction: UP, DOWN, RIGHT, LEFT
 
-## Dig <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Dig <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/dig.png" width="20">
 * direction: UP, DOWN, RIGHT, LEFT
 
-## Pickup <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Pickup <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
 
-## Drop <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Drop <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
 
-## Sleep <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Sleep <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/sleep.png" width="20">
 
-## Phero <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## Phero <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
 * scent: 0 à 31
