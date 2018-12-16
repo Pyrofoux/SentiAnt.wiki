@@ -100,7 +100,9 @@ La fourmis applique une phéromone sur sa position.
 Le champs de vision de la fourmi est limité à un "cercle" de trois cases (par défaut) centré sur elle.
 
 # Les Phéromones
+
 <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/pheromone.png" width="100">
+
 ## Introduction
 
 La production et l'usage de phéromones est une caractéristique propre des insectes eusociaux. La structure sociale, la cohésion des congénères, la productivité de la colonie dépendent de ces molécules odorantes.
