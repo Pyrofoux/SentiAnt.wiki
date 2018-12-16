@@ -118,10 +118,8 @@ Lorsqu'une fourmi applique une phéromone à sa position, toute phéromone préc
 
 ### Sentir une phéromone environnante :
 
-L’odeur dégagée par une phéromone a une portée de 5 cases en distance : ci-dessous est représenté une phéromone qui a perdu 2 rangs de portée. L’odeur porte au-delà des murs et rochers.
-
-
-Lorsqu’une fourmi est à portée d’une phéromone (zone verte), celle-ci est ajoutée à la liste de phéromones perçues. Elle fait ainsi partie des paramètres d’entrée de l’algorithme des fourmis.
+L’odeur dégagée par une phéromone a une portée de 5 cases en distance.
+Lorsqu’une fourmi est à portée d’une phéromone, celle-ci est ajoutée à la liste de phéromones perçues. Elle fait ainsi partie des paramètres d’entrée de l’algorithme des fourmis.
 
 ### Interagir avec une phéromone au sol :
 
