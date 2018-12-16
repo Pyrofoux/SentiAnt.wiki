@@ -12,28 +12,26 @@ On y trouve 3 types de cases différentes :
 ## Ressources du monde
 Sur la carte du monde sont initialement répartis un nombre limité de ressources. Celles-ci sont instanciées lors de la génération de manière **aléatoire** et **équitable**.
 
-# Case Libre
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="100">
+# Case Libre <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="20">
+
 
 Une fourmi peut évoluer sur cette case.
 On peut y trouver au plus une resource et les fourmis peuvent y placer au plus une phéromone.
 
-# Les murs (ou Dirt)
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/walll.png" width="100">
+# Les murs (ou Dirt) <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/walll.png" width="20">
+
 
 Un mur est une case sur laquelle une fourmi ne peut se déplacer. Néanmoins, elle peut prendre le temps de la creuser pour pouvoir ensuite s'y déplacer. Ainsi, elle peut y découvrir une ressource enterrée.
 
-# Les Rochers
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-rock.png" width="100">
+# Les Rochers <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/square-rock.png" width="20">
+
 
 Un rocher sur une case ne peut pas être impacté par une fourmi adjacente :
 * elle ne peut pas s'y déplacer
 * elle ne peut pas le creuser
 * elle ne peut pas y appliquer une phéromone
 
-# Ressource
-
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/bread.png" width="100">
+# Ressource <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/bread.png" width="20">
 
 ## Description
 Les ressources permettent à la reine de créer des fourmis.
@@ -48,9 +46,7 @@ Ressource | Nombre de ressources | Nombre de fourmis
 --- | --- | ---
 Pain | 1 | 1
 
-# Cookie
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/cookie.jpg" width="100">
-
+# Cookie <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/cookie.jpg" width="20">
 ## Description
 Le cookie est une entité unique du jeu. Ramener le cookie à la reine de sa fourmilière fait gagner la partie à cette fourmilière. Le cookie peut être porté par une fourmi.
 
@@ -61,9 +57,7 @@ Le cookie est situé au milieu de la map.
 ## Description
 La reine est une unité immobile qui peut créer des fourmis en consommant une ressource adjacente.
 
-# Fourmi
-
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant.png" width="100">
+# Fourmi <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant.png" width="20">
 
 ## Description
 Les fourmis sont les unités à tout faire de la fourmilière. Le comportement de celle-ci est dicté par un script donné par le joueur.
@@ -99,9 +93,7 @@ La fourmis applique une phéromone sur sa position.
 ## Champs de vision d'une fourmi
 Le champs de vision de la fourmi est limité à un "cercle" de trois cases (par défaut) centré sur elle.
 
-# Les Phéromones
-
-<img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/pheromone.png" width="100">
+# Les Phéromones <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/pheromone.png" width="20">
 
 ## Introduction
 
