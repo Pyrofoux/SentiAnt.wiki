@@ -1,9 +1,9 @@
 # Fonction Queen
 
 ## Spawn ant
-* name
-* type
-* position
+* name: identifiant
+* type: type de la fourmi
+* position: 1 à 8
 
 # Fonction Ant
 
@@ -23,4 +23,4 @@
 ## Sleep
 
 ## Phero
-* scent: 0 to 31
+* scent: 0 à 31
