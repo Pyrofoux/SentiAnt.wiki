@@ -12,7 +12,7 @@ On y trouve 3 types de cases différentes :
 ## Ressources du monde
 Sur la carte du monde sont initialement répartis un nombre limité de ressources. Celles-ci sont instanciées lors de la génération de manière **aléatoire** et **équitable**.
 
-# Case Libre <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="20">
+# Case Libre <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/floor.png" width="30">
 
 
 Une fourmi peut évoluer sur cette case.
