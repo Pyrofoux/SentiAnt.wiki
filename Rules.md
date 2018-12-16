@@ -79,23 +79,23 @@ Les fourmis peuvent:
 
 ### Ramasser une ressource <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
 
-
 **Coûte une action**
+
 Chaque fourmi ne peut porter qu'une seule ressource sur elle.
 Pour ramasser une ressource, la fourmi doit être positionnée sur la même case que cette ressource et ne pas avoir déjà une ressource sur elle.
 
 ### Déposer une ressource <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
 
-
 **Coûte une action**
+
 Une fourmi peut poser la ressource qu'elle porte sur sa case.
 
 ### Attaquer une autre fourmi <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
 **Coûte une action**
 
 ### Poser une phéromone <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
-**Ne coûte pas son tour à la fourmi.**
 
+**Ne coûte pas son tour à la fourmi.**
 
 Cette action peut être réalisée en parallèle à une autre action ci-dessus.
 La fourmis applique une phéromone sur sa position.
