@@ -5,8 +5,8 @@
 ### Description
 Fait apparaître une nouvelle fourmi à côté de la reine
 ### Paramètre
-* name: identifiant
-* type: type de la fourmi
+* name: identifiant (5 caractères maximum)
+* type: type de la fourmi (quelle classe utilise t-elle?)
 * position: 1 à 8
 
 # Fonction Ant
