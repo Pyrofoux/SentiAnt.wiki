@@ -10,6 +10,18 @@ Fait apparaître une nouvelle fourmi à côté de la reine
 * position: entier de 1 à 8
 
 # Fonction Ant
+
+## Methode nouveau tour
+
+### Syntaxe : 
+   def newTurn(self,FOV,pheromones):
+
+### Description
+Permet de déclarer au jeu les actions de la fourmi et pour la fourmi de récupérer son FOV (champ de vision) et les phéromones qu'elle peut sentir. Il faut appeler les fonctions ci-dessous à l'intérieur de cette méthode.
+
+La matrice FOV[0][x][y] permet de connaître un type de bloc proche d'une fourmi (à distance de 7 cases maximum)
+FOV[1][x][y] voit les ressources : pains et cookie.
+
 ## self.Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
 
 ### Description
