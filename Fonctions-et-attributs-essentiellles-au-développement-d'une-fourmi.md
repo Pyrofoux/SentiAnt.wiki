@@ -2,7 +2,7 @@
 
 ## self.SPAWNS[]
 
-### C'est une liste contenant les 8 points de création de fourmi possible pour sa reine
+### C'est une liste contenant les 8 points de création de fourmi possibles pour sa reine.
 
 ## self.SpawnAnt("name",type,position) <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
 
