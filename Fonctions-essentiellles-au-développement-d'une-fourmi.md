@@ -1,6 +1,6 @@
 # Fonction Queen
 
-## Spawn ant <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
+## self.SpawnAnt <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
 
 ### Description
 Fait apparaître une nouvelle fourmi à côté de la reine
@@ -10,40 +10,40 @@ Fait apparaître une nouvelle fourmi à côté de la reine
 * position: entier de 1 à 8
 
 # Fonction Ant
-## Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## self.Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
 
 ### Description
 la fourmi se déplace dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## Attack <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
+## self.Attack <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
 
 ### Description
 la fourmi attaque la fourmi dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## Dig <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/dig.png" width="20">
+## self.Dig <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/dig.png" width="20">
 
 ### Description
 la fourmi creuse le bloc de mur dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## Pickup <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
+## self.Pickup <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
 ### Description
 La fourmi récupère la ressource sur sa case
 
-## Drop <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
+## self.Drop <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
 ### Description
 La fourmi pose la ressource transportée sur sa case.
 
-## Sleep <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/sleep.png" width="20">
+## self.Sleep <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/sleep.png" width="20">
 ### Description
 La fourmi passe son tour.
 
-## Phero <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
+## self.Phero <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
 
 ### Description
 la fourmi place une phéromone sur sa case.
