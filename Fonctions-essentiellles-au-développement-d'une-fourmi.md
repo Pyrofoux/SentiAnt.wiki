@@ -25,7 +25,8 @@ FOV[1][x][y] voit les ressources : pains et cookie.
 La matrice pheromones[x][y] répertorie les phéromones que la fourmi peut sentir avec la valeur associée, ou None si la case n'a pas de phéromone.
 Ces coordonnées en x,y sont relatives à la position de la fourmi.
 
-##Exemple
+## Exemple
+
 if FOV[1][1][2]=="Bread"
 
 permet de tester si la fourmi voit du pain 1 case à sa droite et à 2 en bas de sa position acelle.
@@ -69,3 +70,11 @@ La fourmi passe son tour.
 la fourmi place une phéromone sur sa case.
 ### Paramètre
 * scent: 0 à 31
+
+## self.getHP
+### Description
+Permet de récupérer le nombre de PV restant de la fourmi
+
+## self.getHolding
+### Description
+Permet de récupérer l'objet transporter par la fourmi
