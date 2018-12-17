@@ -2,6 +2,8 @@
 
 ## self.SpawnAnt <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
 
+### Convention de nommage
+QueenNOM_DE_LA_CLASSE
 ### Description
 Fait apparaître une nouvelle fourmi à côté de la reine
 ### Paramètre
