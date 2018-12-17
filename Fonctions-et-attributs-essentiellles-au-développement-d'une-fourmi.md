@@ -1,6 +1,10 @@
 # Queen
 
-## self.SpawnAnt <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
+## self.SPAWNS
+
+### C'est une liste contenant les 8 points de création de fourmi possible pour sa reine
+
+## self.SpawnAnt("name",type,position) <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
 
 ### Convention de nommage
 QueenNOM_DE_LA_CLASSE
@@ -9,7 +13,7 @@ Fait apparaître une nouvelle fourmi à côté de la reine
 ### Paramètre
 * name: identifiant (5 caractères maximum)
 * type: type de la fourmi (quelle classe utilise t-elle?)
-* position: entier de 1 à 8
+* position: self.SPAWNS[entier de 1 à 8]
 
 # Ant
 
@@ -33,32 +37,32 @@ if FOV[1][1][2]=="Bread"
 
 permet de tester si la fourmi voit du pain 1 case à sa droite et à 2 en bas de sa position acelle.
 
-## self.Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
+## self.Move(direction) <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
 
 ### Description
 la fourmi se déplace dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## self.Attack <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
+## self.Attack(direction) <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/attack.png" width="20">
 
 ### Description
 la fourmi attaque la fourmi dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## self.Dig <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/dig.png" width="20">
+## self.Dig(direction) <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/dig.png" width="20">
 
 ### Description
 la fourmi creuse le bloc de mur dans la direction désignée.
 ### Paramètre
 * direction: "up" ou "down" ou "right" ou "left"
 
-## self.Pickup <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
+## self.Pickup() <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20pleine.png" width="20">
 ### Description
 La fourmi récupère la ressource sur sa case
 
-## self.Drop <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
+## self.Drop() <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/icon%20brouette%20vide.png" width="20">
 ### Description
 La fourmi pose la ressource transportée sur sa case.
 
@@ -66,17 +70,24 @@ La fourmi pose la ressource transportée sur sa case.
 ### Description
 La fourmi passe son tour.
 
-## self.Phero <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
+## self.Phero(scent) <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/pheromone.png" width="20">
 
 ### Description
 la fourmi place une phéromone sur sa case.
 ### Paramètre
 * scent: 0 à 31
 
-## self.getHP
+## self.getHP()
 ### Description
-Permet de récupérer le nombre de PV restant de la fourmi
+Permet de récupérer le nombre de PV restants de la fourmi
 
-## self.getHolding
+## self.getHolding()
 ### Description
-Permet de récupérer l'objet transporter par la fourmi
+Permet de récupérer l'objet transporté par la fourmi
+
+### Valeurs possibles
+None si la fourmi ne transporte rien
+
+"bread" si elle transporte du pain
+
+"cookie" si elle transporte le cookie
