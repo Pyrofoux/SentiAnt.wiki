@@ -1,4 +1,4 @@
-# Fonction Queen
+# Queen
 
 ## self.SpawnAnt <img src="https://raw.githubusercontent.com/Pyrofoux/SentiAnt/master/wiki/ant%20icon.png" width="20">
 
@@ -9,7 +9,7 @@ Fait apparaître une nouvelle fourmi à côté de la reine
 * type: type de la fourmi (quelle classe utilise t-elle?)
 * position: entier de 1 à 8
 
-# Fonction Ant
+# Ant
 
 ## Methode nouveau tour
 
