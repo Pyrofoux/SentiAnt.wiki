@@ -5,8 +5,8 @@ Ce projet consiste à concevoir une plateforme accessible permettant la créatio
 
 ## Installer le projet(Pycharm)
 
-* [Installation du jeu](https://github.com/Pyrofoux/SentiAnt/wiki/Installer%20le%20jeu)
 * [Règles du jeu](https://github.com/Pyrofoux/SentiAnt/wiki/Rules)
-* [Créer la fourmilière](https://github.com/Pyrofoux/SentiAnt/wiki/Create)
+* [Créer la fourmilière](https://github.com/Pyrofoux/SentiAnt/wiki/Fonctions-essentiellles-au-d%C3%A9veloppement-d'une-fourmi)
+* [Installation du jeu](https://github.com/Pyrofoux/SentiAnt/wiki/Installer-le-jeu)
 
 ## Documentation
