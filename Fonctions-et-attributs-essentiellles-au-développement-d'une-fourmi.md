@@ -1,6 +1,6 @@
 # Queen
 
-## self.SPAWNS
+## self.SPAWNS[]
 
 ### C'est une liste contenant les 8 points de création de fourmi possible pour sa reine
 
