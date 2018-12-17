@@ -7,7 +7,6 @@ Ce projet consiste à concevoir une plateforme accessible permettant la créatio
 
 * [Installation du jeu](https://github.com/Pyrofoux/SentiAnt/wiki/Installer%20le%20jeu)
 * [Règles du jeu](https://github.com/Pyrofoux/SentiAnt/wiki/Rules)
-* [Github](https://github.com/Pyrofoux/SentiAnt/wiki/Github)
 * [Créer la fourmilière](https://github.com/Pyrofoux/SentiAnt/wiki/Create)
 
 ## Documentation
