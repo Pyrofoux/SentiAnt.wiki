@@ -19,8 +19,16 @@ Fait apparaître une nouvelle fourmi à côté de la reine
 ### Description
 Permet de déclarer au jeu les actions de la fourmi et pour la fourmi de récupérer son FOV (champ de vision) et les phéromones qu'elle peut sentir. Il faut appeler les fonctions ci-dessous à l'intérieur de cette méthode.
 
-La matrice FOV[0][x][y] permet de connaître un type de bloc proche d'une fourmi (à distance de 7 cases maximum)
+
+La matrice FOV[0][x][y] permet de connaître un type de bloc proche d'une fourmi (à distance de 7 cases maximum).
 FOV[1][x][y] voit les ressources : pains et cookie.
+La matrice pheromones[x][y] répertorie les phéromones que la fourmi peut sentir avec la valeur associée, ou None si la case n'a pas de phéromone.
+Ces coordonnées en x,y sont relatives à la position de la fourmi.
+
+##Exemple
+if FOV[1][1][2]=="Bread"
+
+permet de tester si la fourmi voit du pain 1 case à sa droite et à 2 en bas de sa position acelle.
 
 ## self.Move <img src="https://github.com/Pyrofoux/SentiAnt/blob/master/wiki/d%C3%A9placement.png" width="20">
 
