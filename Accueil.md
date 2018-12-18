@@ -1,5 +1,3 @@
-# Home
-
 Bienvenue sur le projet SentiAnt.
 Ce projet consiste à concevoir une plateforme ludique et accessible permettant la création de bot.
 
